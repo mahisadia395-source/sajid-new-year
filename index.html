@@ -129,9 +129,9 @@ button {
 
 </div>
 
-<audio id="music" loop>
-  <source src="Vidssave.com G-Eazy &amp; Halsey - Him &amp; I (Lyrics) 48KBPS.mp3" type="audio/mpeg">
-</audio>
+window.addEventListener("load", () => {
+  document.getElementById("music").play().catch(() => {});
+});
 
 <script>
   const pictures = [
